@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Благотворительный сбор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+  <div class="charity-card">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h1 id="projectName">Загрузка проекта...</h1>
+      <p id="description">Получаем данные из блокчейна...</p>
+    </div>
+
+    <!-- INFO -->
+    <div class="stats">
+      <div class="stat">
+        <span class="label">Цель сбора</span>
+        <span class="value"><span id="goal">0</span> ETH</span>
+      </div>
+      <div class="stat">
+        <span class="label">Собрано</span>
+        <span class="value"><span id="totalFunds">0</span> ETH</span>
+      </div>
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="progress-section">
+      <div class="progress-bar">
+        <div id="progress" class="progress-fill"></div>
+      </div>
+      <span class="progress-text">Прогресс сбора средств</span>
+    </div>
+
+    <!-- OWNER -->
+    <div class="owner">
+      Ответственный адрес:
+      <span id="owner">—</span>
+    </div>
+
+    <!-- CONNECT -->
+    <button id="connectBtn" class="btn secondary">
+      Подключить MetaMask
+    </button>
+
+    <!-- DONATION -->
+    <div class="donation">
+      <input
+        id="amount"
+        type="number"
+        step="0.01"
+        placeholder="Сумма пожертвования (ETH)"
+      >
+      <button id="fundBtn" class="btn primary">
+        Пожертвовать ❤️
+      </button>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="actions">
+      <button id="withdrawBtn" class="btn danger">
+        Вывести средства
+      </button>
+      <button id="refundBtn" class="btn secondary">
+        Вернуть пожертвование
+      </button>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      Спасибо за помощь животным 💚
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.11.0/ethers.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
